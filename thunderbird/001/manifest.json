@@ -1,0 +1,61 @@
+{
+  "manifest_version": 2,
+  "name": "Custom Theme 001",
+  "version": "0.2.0",
+  "description": "Light color theme: white content, light grey chrome, strong selection.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "custom-theme-001@local",
+      "strict_min_version": "153.0"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#e9ebf0",
+      "frame_inactive": "#eef0f4",
+
+      "toolbar": "#f6f7f9",
+      "toolbar_text": "#1f2330",
+      "icons": "#3b4150",
+      "icons_attention": "#c77700",
+      "button_background_hover": "rgba(0, 0, 0, 0.06)",
+      "button_background_active": "rgba(0, 0, 0, 0.12)",
+      "toolbar_top_separator": "#e9ebf0",
+      "toolbar_bottom_separator": "#d9dce3",
+      "toolbar_vertical_separator": "#d9dce3",
+
+      "tab_selected": "#f6f7f9",
+      "tab_text": "#1f2330",
+      "tab_background_text": "#4d5466",
+      "tab_line": "#2f5bd3",
+      "tab_loading": "#2f5bd3",
+      "tab_background_separator": "#cfd3dc",
+
+      "toolbar_field": "#ffffff",
+      "toolbar_field_text": "#1f2330",
+      "toolbar_field_border": "#cfd3dc",
+      "toolbar_field_focus": "#ffffff",
+      "toolbar_field_text_focus": "#10131a",
+      "toolbar_field_border_focus": "#2f5bd3",
+      "toolbar_field_highlight": "#2f5bd3",
+      "toolbar_field_highlight_text": "#ffffff",
+
+      "sidebar": "#ffffff",
+      "sidebar_text": "#1f2330",
+      "sidebar_border": "#d9dce3",
+      "sidebar_highlight": "#cddcff",
+      "sidebar_highlight_text": "#0b1a40",
+      "sidebar_highlight_border": "#2f5bd3",
+
+      "popup": "#ffffff",
+      "popup_text": "#1f2330",
+      "popup_border": "#c3c8d2",
+      "popup_highlight": "#2f5bd3",
+      "popup_highlight_text": "#ffffff"
+    },
+    "properties": {
+      "color_scheme": "light",
+      "content_color_scheme": "light"
+    }
+  }
+}

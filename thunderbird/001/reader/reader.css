@@ -1,0 +1,24 @@
+/* Message as a white page on a grey desk.
+   Change the values here, save, press Reload in Debug Add-ons,
+   then click another message. */
+
+/* Desk: the area around the page. */
+html {
+  background: #e9ebf0 !important;
+  padding: 24px 16px !important;
+  min-height: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Page: the message itself, plain text or HTML. */
+body {
+  box-sizing: border-box !important;
+  max-width: 860px !important;
+  min-height: calc(100vh - 48px) !important;
+  margin: 0 auto !important;
+  padding: 32px 40px !important;
+  background-color: #ffffff !important;
+  border: 1px solid #d9dce3 !important;
+  border-radius: 4px !important;
+  box-shadow: 0 1px 4px rgba(16, 19, 26, 0.08) !important;
+}
