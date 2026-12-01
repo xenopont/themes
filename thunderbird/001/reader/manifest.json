@@ -1,7 +1,7 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "name": "Reader Page 001",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Shows every message as a white page on a grey desk.",
   "browser_specific_settings": {
     "gecko": {
@@ -9,7 +9,7 @@
       "strict_min_version": "153.0"
     }
   },
-  "permissions": ["messagesModify"],
+  "permissions": ["messagesRead", "scripting"],
   "background": {
     "scripts": ["background.js"]
   }

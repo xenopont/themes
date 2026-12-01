@@ -7,7 +7,7 @@
 
 1. Tools > Developer Tools > Debug Add-ons.
 2. Load Temporary Add-on, выбрать `manifest.json` из этой папки (`reader`).
-3. Thunderbird спросит разрешение читать и изменять письма при показе. Это нужно, чтобы вставлять CSS.
+3. Thunderbird спросит разрешение читать письма. Это нужно, чтобы вставлять CSS при их показе (Manifest V3: `messagesRead` и `scripting`).
 
 После правок `reader.css`: Reload у дополнения, потом открыть другое письмо.
 
